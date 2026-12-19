@@ -7,7 +7,7 @@
 ---
 
 ## 1. Gambaran Umum Proyek
-**DropoutML UKSW** merupakan sistem peringatan dini risiko putus studi (*student dropout early warning system*) dan segmentasi profil akademik mahasiswa berbasis **Explainable Machine Learning** serta pendekatan hibrida **Klasterisasi–Klasifikasi**. Seluruh alur kerja dirancang **bebas kebocoran data (*zero data leakage*)**, terkalibrasi secara probabilistik, dapat dijelaskan secara lokal via *TreeSHAP*, serta dapat dijalankan sepenuhnya pada laptop CPU standar.
+**DropoutML** merupakan sistem peringatan dini risiko putus studi (*student dropout early warning system*) dan segmentasi profil akademik mahasiswa berbasis **Explainable Machine Learning** serta pendekatan hibrida **Klasterisasi–Klasifikasi**. Seluruh alur kerja dirancang **bebas kebocoran data (*zero data leakage*)**, terkalibrasi secara probabilistik, dapat dijelaskan secara lokal via *TreeSHAP*, serta dapat dijalankan sepenuhnya pada laptop CPU standar.
 
 - **Dataset Terbuka:** *Predict Students' Dropout and Academic Success* — UCI Machine Learning Repository **ID 697** (DOI: `10.24432/C5MC89`; Realinho et al., 2022, *Data* MDPI, DOI: `10.3390/data7110146`, Lisensi **CC BY 4.0**).
 - **Ukuran Data:** 4.424 mahasiswa × 36 fitur prediktor + 1 variabel target (0 *missing value*, 0 duplikat), dibagi secara terstratifikasi 3 kelas asli menjadi **70% Train (3.096) / 15% Validation (664) / 15% Test (664)** (`random_state=42`).
