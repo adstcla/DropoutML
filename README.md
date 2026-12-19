@@ -1,4 +1,4 @@
-# DropoutML UKSW — Sistem Peringatan Dini Risiko Putus Studi dan Segmentasi Profil Akademik Mahasiswa
+# DropoutML — Sistem Peringatan Dini Risiko Putus Studi dan Segmentasi Profil Akademik Mahasiswa
 
 > **Tugas Akhir Semester (TAS) Berbasis Riset — Program Magister Sains Data**
 > Fakultas Sains dan Matematika, Universitas Kristen Satya Wacana (UKSW)
